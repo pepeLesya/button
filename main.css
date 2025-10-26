@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+button {
+  font: inherit;
+  border: none;
+  cursor: pointer;
+  background: none;
+  color: inherit;
+}
+
+
+body{
+width: 210px;
+}
+
+.buttonGroup {
+  display: inline-flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.buttonGroup .btn:not(:last-child) {
+  flex: 1 1 auto;
+}
+
+
+.btn {
+  height: 42px;
+  padding: 0 16px;
+  border-radius: 6px;
+  color: white;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  justify-content: center;
+  background: #107edc;
+}
+
+.btnIcon {
+  width: 42px;
+  padding: 0;
+  background: transparent;
+  border: 1px solid #dadada;
+  color: #595959;
+  flex-shrink: 0;
+}
+
+
